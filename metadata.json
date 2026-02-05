@@ -1,0 +1,8 @@
+{
+  "name": "EduCat Open School Management",
+  "description": "A comprehensive open-source school ERP with modular management for students, teachers, transport, canteen, and finance, featuring barcode scanner integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
